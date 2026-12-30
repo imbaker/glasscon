@@ -14,7 +14,7 @@
     "format:check": "prettier --config prettier.config.mjs --check ."
   },
   "dependencies": {
-    "@astrojs/netlify": "^8.2.15",
+    "@astrojs/netlify": "^8.3.0",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.5.2",
     "astro-embed": "^0.14.0",
